@@ -6,7 +6,7 @@
         {
           "node_type": "item",
           "title": "cc-1c-skills",
-          "description": "817 Самый популярный набор skills для 1С: полный цикл разработки для Claude Code, Cursor и Codex Плагины, правила и skills 2026-11-15",
+          "description": "842 Самый популярный набор skills для 1С: полный цикл разработки для Claude Code, Cursor и Codex Плагины, правила и skills 2026-11-30",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -15,11 +15,11 @@
             "id": 1152709086,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T16:20:25Z",
-            "open_issues": 11,
+            "last_commit": "2026-11-30T18:49:07Z",
+            "open_issues": 9,
             "owner": "Nikolay-Shirokov",
             "repo": "cc-1c-skills",
-            "stars": 839,
+            "stars": 842,
             "topics": [
               "1c",
               "1c-enterprise",
@@ -34,7 +34,7 @@
         {
           "node_type": "item",
           "title": "1c_mcp",
-          "description": "586 Фреймворк, чтобы сделать MCP-сервер из самой базы 1С Живая база и фреймворки 2026-11-03",
+          "description": "599 Фреймворк, чтобы сделать MCP-сервер из самой базы 1С Живая база и фреймворки 2026-11-30",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -43,11 +43,11 @@
             "id": 996690677,
             "language": "1C Enterprise",
             "license": null,
-            "last_commit": "2026-11-24T19:16:44Z",
+            "last_commit": "2026-11-30T09:56:05Z",
             "open_issues": 4,
             "owner": "vladimir-kharin",
             "repo": "1c_mcp",
-            "stars": 594,
+            "stars": 599,
             "topics": [
               "mcp"
             ]
@@ -57,7 +57,7 @@
         {
           "node_type": "item",
           "title": "ai_rules_1c",
-          "description": "556 Правила, субагенты и skills для AI-разработки на 1С — для любого агента Плагины, правила и skills 2026-11-21",
+          "description": "565 Правила, субагенты и skills для AI-разработки на 1С — для любого агента Плагины, правила и skills 2026-11-30",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -66,11 +66,11 @@
             "id": 1048024121,
             "language": "PowerShell",
             "license": null,
-            "last_commit": "2026-11-29T09:48:23Z",
+            "last_commit": "2026-11-30T16:15:57Z",
             "open_issues": 0,
             "owner": "comol",
             "repo": "ai_rules_1c",
-            "stars": 563,
+            "stars": 565,
             "topics": []
           },
           "first_seen": "2026-08-28T19:48:31.789Z"
@@ -78,7 +78,7 @@
         {
           "node_type": "item",
           "title": "1c-mcp-toolkit",
-          "description": "378 Живая база для агента за пять минут — просто открыть обработку Живая база и фреймворки 2026-11-01",
+          "description": "387 Живая база для агента за пять минут — просто открыть обработку Живая база и фреймворки 2026-11-01",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -91,7 +91,7 @@
             "open_issues": 13,
             "owner": "ROCTUP",
             "repo": "1c-mcp-toolkit",
-            "stars": 384,
+            "stars": 387,
             "topics": [
               "1c",
               "mcp"
@@ -102,7 +102,7 @@
         {
           "node_type": "item",
           "title": "EDT-MCP",
-          "description": "345 Плагин, который открывает AI-агенту рабочее пространство 1C:EDT IDE-интеграции 2026-11-23",
+          "description": "353 Плагин, который открывает AI-агенту рабочее пространство 1C:EDT IDE-интеграции 2026-11-30",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -111,11 +111,11 @@
             "id": 1127068869,
             "language": "Java",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T18:10:06Z",
-            "open_issues": 34,
+            "last_commit": "2026-11-30T19:54:36Z",
+            "open_issues": 35,
             "owner": "DitriXNew",
             "repo": "EDT-MCP",
-            "stars": 352,
+            "stars": 353,
             "topics": [
               "1c-enterprise",
               "edt",
@@ -128,7 +128,7 @@
         {
           "node_type": "item",
           "title": "Unica",
-          "description": "265 Плагин для Claude Code и Codex: skills плюс собственный MCP runtime для 1С Плагины, правила и skills 2026-11-23",
+          "description": "281 Плагин для Claude Code и Codex: skills плюс собственный MCP runtime для 1С Плагины, правила и skills 2026-11-30",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -137,11 +137,11 @@
             "id": 1227187618,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T13:41:13Z",
-            "open_issues": 568,
+            "last_commit": "2026-11-30T17:35:28Z",
+            "open_issues": 560,
             "owner": "IngvarConsulting",
             "repo": "unica",
-            "stars": 280,
+            "stars": 282,
             "topics": [
               "1c-enterprise",
               "claude-code-plugin",
@@ -157,7 +157,7 @@
         {
           "node_type": "item",
           "title": "mcp-1c",
-          "description": "259 Один Go-бинарник, который даёт агенту и живую базу, и поиск по коду Метаданные и анализ кода 2026-11-23",
+          "description": "264 Один Go-бинарник, который даёт агенту и живую базу, и поиск по коду Метаданные и анализ кода 2026-11-25",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -192,7 +192,7 @@
         {
           "node_type": "item",
           "title": "rlm-tools-bsl",
-          "description": "236 Анализ огромных конфигураций (ERP, УХ) без RAG и без траты токенов на чтение файлов Метаданные и анализ кода 2026-11-22",
+          "description": "240 Анализ огромных конфигураций (ERP, УХ) без RAG и без траты токенов на чтение файлов Метаданные и анализ кода 2026-11-26",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -202,10 +202,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-26T09:10:12Z",
-            "open_issues": 2,
+            "open_issues": 4,
             "owner": "Dach-Coin",
             "repo": "rlm-tools-bsl",
-            "stars": 239,
+            "stars": 240,
             "topics": []
           },
           "first_seen": "2026-08-28T19:48:31.789Z"
@@ -213,7 +213,7 @@
         {
           "node_type": "item",
           "title": "mcp-bsl-platform-context",
-          "description": "211 Синтакс-помощник для AI — чтобы агент перестал выдумывать методы платформы Справка платформы 2026-03-10",
+          "description": "215 Синтакс-помощник для AI — чтобы агент перестал выдумывать методы платформы Справка платформы 2026-03-10",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -237,8 +237,41 @@
         },
         {
           "node_type": "item",
+          "title": "code-index-mcp",
+          "description": "171 Быстрый индекс кода для агента: один бинарник, SQLite, ответ за миллисекунды Метаданные и анализ кода 2026-11-30",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Поиск по коду для ИИ-агентов: 32 инструмента MCP, индекс на SQLite, один бинарник без зависимостей. Разбирает выгрузки 1С:Предприятие — Конфигуратор и EDT; конфигурация на 88 тыс. файлов индексируется за 6 минут, ответ на запрос — 10 мс. Code index MCP server: tree-sitter AST for 14 languages, 20 universal tools + 12 for 1C/BSL.",
+            "homepage": "https://infostart.ru/1c/tools/2677918/",
+            "id": 1194762164,
+            "language": "Rust",
+            "license": "MIT",
+            "last_commit": "2026-11-30T20:15:10Z",
+            "open_issues": 0,
+            "owner": "Regsorm",
+            "repo": "code-index-mcp",
+            "stars": 171,
+            "topics": [
+              "1c-enterprise",
+              "ast",
+              "bsl",
+              "code-index",
+              "code-search",
+              "developer-tools",
+              "mcp",
+              "model-context-protocol",
+              "onescript",
+              "rust",
+              "tree-sitter"
+            ]
+          },
+          "first_seen": "2026-09-28T16:18:39.546Z"
+        },
+        {
+          "node_type": "item",
           "title": "mcp-1c-v1",
-          "description": "170 RAG по структуре конфигурации: «найди, где хранится X» на естественном языке Метаданные и анализ кода 2025-08-04",
+          "description": "171 RAG по структуре конфигурации: «найди, где хранится X» на естественном языке Метаданные и анализ кода 2025-08-04",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -258,41 +291,8 @@
         },
         {
           "node_type": "item",
-          "title": "code-index-mcp",
-          "description": "166 Быстрый индекс кода для агента: один бинарник, SQLite, ответ за миллисекунды Метаданные и анализ кода 2026-11-15",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Поиск по коду для ИИ-агентов: 32 инструмента MCP, индекс на SQLite, один бинарник без зависимостей. Разбирает выгрузки 1С:Предприятие — Конфигуратор и EDT; конфигурация на 88 тыс. файлов индексируется за 6 минут, ответ на запрос — 10 мс. Code index MCP server: tree-sitter AST for 14 languages, 20 universal tools + 12 for 1C/BSL.",
-            "homepage": "https://infostart.ru/1c/tools/2677918/",
-            "id": 1194762164,
-            "language": "Rust",
-            "license": "MIT",
-            "last_commit": "2026-11-26T20:27:50Z",
-            "open_issues": 2,
-            "owner": "Regsorm",
-            "repo": "code-index-mcp",
-            "stars": 170,
-            "topics": [
-              "1c-enterprise",
-              "ast",
-              "bsl",
-              "code-index",
-              "code-search",
-              "developer-tools",
-              "mcp",
-              "model-context-protocol",
-              "onescript",
-              "rust",
-              "tree-sitter"
-            ]
-          },
-          "first_seen": "2026-09-28T16:18:39.546Z"
-        },
-        {
-          "node_type": "item",
           "title": "CodePilot1C",
-          "description": "159 AI-ассистент, встроенный прямо в EDT: чат, агентный режим и MCP Host IDE-интеграции 2026-10-19",
+          "description": "160 AI-ассистент, встроенный прямо в EDT: чат, агентный режим и MCP Host IDE-интеграции 2026-10-19",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -313,7 +313,7 @@
         {
           "node_type": "item",
           "title": "mcp-onec-test-runner",
-          "description": "124 METR — агент сам запускает YaXUnit-тесты, сборку и синтакс-контроль Проверка кода и тестирование 2026-03-22",
+          "description": "125 METR — агент сам запускает YaXUnit-тесты, сборку и синтакс-контроль Проверка кода и тестирование 2026-03-22",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -334,7 +334,7 @@
         {
           "node_type": "item",
           "title": "bsl-analyzer",
-          "description": "118 Быстрый анализатор BSL на Rust: линтер, LSP и MCP в одном бинарнике Проверка кода и тестирование 2026-11-23",
+          "description": "119 Быстрый анализатор BSL на Rust: линтер, LSP и MCP в одном бинарнике Проверка кода и тестирование 2026-11-30",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -343,11 +343,11 @@
             "id": 1175453476,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-29T15:31:57Z",
-            "open_issues": 293,
+            "last_commit": "2026-11-30T19:11:00Z",
+            "open_issues": 296,
             "owner": "itrous",
             "repo": "bsl-analyzer",
-            "stars": 118,
+            "stars": 119,
             "topics": []
           },
           "first_seen": "2026-08-28T19:48:31.789Z"
@@ -355,7 +355,7 @@
         {
           "node_type": "item",
           "title": "1c-mcp-metacode",
-          "description": "113 Конфигурация в виде графа в Neo4j: объекты, модули, процедуры и связи между ними Метаданные и анализ кода 2026-08-19",
+          "description": "114 Конфигурация в виде графа в Neo4j: объекты, модули, процедуры и связи между ними Метаданные и анализ кода 2026-08-19",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -365,10 +365,10 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-08-19T01:09:39Z",
-            "open_issues": 16,
+            "open_issues": 17,
             "owner": "ROCTUP",
             "repo": "1c-mcp-metacode",
-            "stars": 114,
+            "stars": 115,
             "topics": [
               "1c",
               "mcp"
@@ -395,11 +395,11 @@
                 "id": 1127068869,
                 "language": "Java",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T18:10:06Z",
-                "open_issues": 34,
+                "last_commit": "2026-11-30T19:54:36Z",
+                "open_issues": 35,
                 "owner": "DitriXNew",
                 "repo": "EDT-MCP",
-                "stars": 352,
+                "stars": 353,
                 "topics": [
                   "1c-enterprise",
                   "edt",
@@ -421,8 +421,8 @@
                 "id": 1280241714,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T22:05:40Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-30T20:40:31Z",
+                "open_issues": 1,
                 "owner": "keyfire",
                 "repo": "edt-bridge",
                 "stars": 30,
@@ -578,11 +578,11 @@
                 "id": 996690677,
                 "language": "1C Enterprise",
                 "license": null,
-                "last_commit": "2026-11-24T19:16:44Z",
+                "last_commit": "2026-11-30T09:56:05Z",
                 "open_issues": 4,
                 "owner": "vladimir-kharin",
                 "repo": "1c_mcp",
-                "stars": 594,
+                "stars": 599,
                 "topics": [
                   "mcp"
                 ]
@@ -605,7 +605,7 @@
                 "open_issues": 13,
                 "owner": "ROCTUP",
                 "repo": "1c-mcp-toolkit",
-                "stars": 384,
+                "stars": 387,
                 "topics": [
                   "1c",
                   "mcp"
@@ -750,10 +750,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-26T09:10:12Z",
-                "open_issues": 2,
+                "open_issues": 4,
                 "owner": "Dach-Coin",
                 "repo": "rlm-tools-bsl",
-                "stars": 239,
+                "stars": 240,
                 "topics": []
               },
               "title": "rlm-tools-bsl",
@@ -770,11 +770,11 @@
                 "id": 1194762164,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-26T20:27:50Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-30T20:15:10Z",
+                "open_issues": 0,
                 "owner": "Regsorm",
                 "repo": "code-index-mcp",
-                "stars": 170,
+                "stars": 171,
                 "topics": [
                   "1c-enterprise",
                   "ast",
@@ -803,7 +803,7 @@
                 "id": 1349275875,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-20T07:49:53Z",
+                "last_commit": "2026-11-30T13:45:15Z",
                 "open_issues": 0,
                 "owner": "aleksandrgradoboev-svg",
                 "repo": "gyrfalcon",
@@ -856,10 +856,10 @@
                 "language": "Python",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-08-19T01:09:39Z",
-                "open_issues": 16,
+                "open_issues": 17,
                 "owner": "ROCTUP",
                 "repo": "1c-mcp-metacode",
-                "stars": 114,
+                "stars": 115,
                 "topics": [
                   "1c",
                   "mcp"
@@ -984,7 +984,7 @@
                 "open_issues": 0,
                 "owner": "Regsorm",
                 "repo": "bsl-context",
-                "stars": 34,
+                "stars": 35,
                 "topics": []
               },
               "title": "bsl-context",
@@ -1083,11 +1083,11 @@
                 "id": 1175453476,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-29T15:31:57Z",
-                "open_issues": 293,
+                "last_commit": "2026-11-30T19:11:00Z",
+                "open_issues": 296,
                 "owner": "itrous",
                 "repo": "bsl-analyzer",
-                "stars": 118,
+                "stars": 119,
                 "topics": []
               },
               "title": "bsl-analyzer",
@@ -1125,8 +1125,8 @@
                 "id": 1141694908,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-09-28T16:11:46Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-30T15:42:10Z",
+                "open_issues": 1,
                 "owner": "SteelMorgan",
                 "repo": "mcp-bsl-lsp-bridge",
                 "stars": 71,
@@ -1192,7 +1192,7 @@
                 "open_issues": 4,
                 "owner": "genlab-1c",
                 "repo": "prism",
-                "stars": 60,
+                "stars": 62,
                 "topics": [
                   "1c",
                   "1c-enterprise",
@@ -1237,7 +1237,7 @@
                 "open_issues": 9,
                 "owner": "ROCTUP",
                 "repo": "1c-testpilot",
-                "stars": 95,
+                "stars": 96,
                 "topics": [
                   "1c",
                   "mc",
@@ -1311,7 +1311,7 @@
                 "open_issues": 1,
                 "owner": "ROCTUP",
                 "repo": "1c-buddy",
-                "stars": 111,
+                "stars": 112,
                 "topics": [
                   "1c",
                   "mcp"
@@ -1397,7 +1397,7 @@
                 "open_issues": 2,
                 "owner": "prepod2003",
                 "repo": "mcp-rsv-data",
-                "stars": 75,
+                "stars": 76,
                 "topics": [
                   "1c",
                   "1c-enterprise",
@@ -1511,7 +1511,7 @@
                 "id": 1101167547,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-10-17T11:32:00Z",
+                "last_commit": "2026-11-30T15:41:58Z",
                 "open_issues": 0,
                 "owner": "SteelMorgan",
                 "repo": "1c-log-checker",
@@ -1532,7 +1532,7 @@
                 "id": 1149595732,
                 "language": "PowerShell",
                 "license": "MIT",
-                "last_commit": "2026-07-07T12:32:25Z",
+                "last_commit": "2026-11-30T15:42:54Z",
                 "open_issues": 2,
                 "owner": "SteelMorgan",
                 "repo": "1c-ai-sandbox-client-server",
@@ -1659,11 +1659,11 @@
                 "id": 1152709086,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T16:20:25Z",
-                "open_issues": 11,
+                "last_commit": "2026-11-30T18:49:07Z",
+                "open_issues": 9,
                 "owner": "Nikolay-Shirokov",
                 "repo": "cc-1c-skills",
-                "stars": 839,
+                "stars": 842,
                 "topics": [
                   "1c",
                   "1c-enterprise",
@@ -1687,11 +1687,11 @@
                 "id": 1227187618,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T13:41:13Z",
-                "open_issues": 568,
+                "last_commit": "2026-11-30T17:35:28Z",
+                "open_issues": 560,
                 "owner": "IngvarConsulting",
                 "repo": "unica",
-                "stars": 280,
+                "stars": 282,
                 "topics": [
                   "1c-enterprise",
                   "claude-code-plugin",
@@ -1716,11 +1716,11 @@
                 "id": 1048024121,
                 "language": "PowerShell",
                 "license": null,
-                "last_commit": "2026-11-29T09:48:23Z",
+                "last_commit": "2026-11-30T16:15:57Z",
                 "open_issues": 0,
                 "owner": "comol",
                 "repo": "ai_rules_1c",
-                "stars": 563,
+                "stars": 565,
                 "topics": []
               },
               "title": "ai_rules_1c",
@@ -1814,7 +1814,7 @@
                 "open_issues": 25,
                 "owner": "Pradushkoai",
                 "repo": "1c-ai-dev-env",
-                "stars": 19,
+                "stars": 20,
                 "topics": [
                   "1c",
                   "1c-bitrix",
@@ -1845,7 +1845,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:38:35.213Z",
+    "last_updated": "2026-11-30T20:40:41.257Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of MCP servers for 1C:Enterprise ecosystem | Каталог MCP-серверов для экосистемы 1С:Предприятие",
@@ -1853,7 +1853,7 @@
       "id": 1168595356,
       "language": "Python",
       "license": null,
-      "last_commit": "2026-11-23T17:30:45Z",
+      "last_commit": "2026-11-30T18:31:22Z",
       "open_issues": 4,
       "owner": "Untru",
       "repo": "1c-mcp",
@@ -1871,7 +1871,7 @@
         "model-context-protocol"
       ]
     },
-    "original_repository_sha": "c5fc90a8f35dc6bedf3bedbcff7c756e57bd487f",
+    "original_repository_sha": "a1e0b0b85c5f85dd72ef91e7cb6db6a27f50540f",
     "enhanced_repository": "enhansome/enhansome-1c-mcp",
     "enhanced_repository_description": null,
     "title": "Awesome 1C MCP Servers with stars"
