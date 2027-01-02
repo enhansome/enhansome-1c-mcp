@@ -37,19 +37,19 @@ Open-source проекты каталога по числу звёзд на GitH
 
 |  # | Проект                                                                                                                        |   ⭐ | Что это                                                                                       | Раздел                                                                        | Последний коммит |
 | -: | ----------------------------------------------------------------------------------------------------------------------------- | --: | --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ---------------- |
-|  1 | [cc-1c-skills](https://github.com/Nikolay-Shirokov/cc-1c-skills) ⭐ 901 \| 🐛 18 \| 🌐 Python \| 📅 2026-12-28                 | 898 | Самый популярный набор skills для 1С: полный цикл разработки для Claude Code, Cursor и Codex  | [Плагины, правила и skills](#плагины-правила-и-skills)                        | 2026-12-28       |
-|  2 | [1c\_mcp](https://github.com/vladimir-kharin/1c_mcp) ⭐ 630 \| 🐛 63 \| 🌐 1C Enterprise \| 📅 2026-12-29                      | 625 | Фреймворк, чтобы сделать MCP-сервер из самой базы 1С                                          | [Живая база и фреймворки](#живая-база-и-фреймворки)                           | 2026-11-30       |
-|  3 | [ai\_rules\_1c](https://github.com/comol/ai_rules_1c) ⭐ 590 \| 🐛 1 \| 🌐 PowerShell \| 📅 2027-01-01                         | 586 | Правила, субагенты и skills для AI-разработки на 1С — для любого агента                       | [Плагины, правила и skills](#плагины-правила-и-skills)                        | 2026-12-28       |
+|  1 | [cc-1c-skills](https://github.com/Nikolay-Shirokov/cc-1c-skills) ⭐ 902 \| 🐛 20 \| 🌐 Python \| 📅 2026-12-28                 | 898 | Самый популярный набор skills для 1С: полный цикл разработки для Claude Code, Cursor и Codex  | [Плагины, правила и skills](#плагины-правила-и-skills)                        | 2026-12-28       |
+|  2 | [1c\_mcp](https://github.com/vladimir-kharin/1c_mcp) ⭐ 630 \| 🐛 55 \| 🌐 1C Enterprise \| 📅 2027-01-02                      | 625 | Фреймворк, чтобы сделать MCP-сервер из самой базы 1С                                          | [Живая база и фреймворки](#живая-база-и-фреймворки)                           | 2026-11-30       |
+|  3 | [ai\_rules\_1c](https://github.com/comol/ai_rules_1c) ⭐ 590 \| 🐛 1 \| 🌐 PowerShell \| 📅 2027-01-02                         | 586 | Правила, субагенты и skills для AI-разработки на 1С — для любого агента                       | [Плагины, правила и skills](#плагины-правила-и-skills)                        | 2026-12-28       |
 |  4 | [1c-mcp-toolkit](https://github.com/ROCTUP/1c-mcp-toolkit) ⭐ 432 \| 🐛 16 \| 🌐 1C Enterprise \| 📅 2026-11-01                | 428 | Живая база для агента за пять минут — просто открыть обработку                                | [Живая база и фреймворки](#живая-база-и-фреймворки)                           | 2026-11-01       |
-|  5 | [EDT-MCP](https://github.com/DitriXNew/EDT-MCP) ⭐ 380 \| 🐛 49 \| 🌐 Java \| 📅 2026-12-31                                    | 380 | Плагин, который открывает AI-агенту рабочее пространство 1C:EDT                               | [IDE-интеграции](#ide-интеграции)                                             | 2026-12-27       |
-|  6 | [Unica](https://github.com/IngvarConsulting/unica) ⭐ 312 \| 🐛 695 \| 🌐 Rust \| 📅 2027-01-01                                | 310 | Плагин для Claude Code и Codex: skills плюс собственный MCP runtime для 1С                    | [Плагины, правила и skills](#плагины-правила-и-skills)                        | 2026-12-28       |
-|  7 | [mcp-1c](https://github.com/feenlace/mcp-1c) ⭐ 292 \| 🐛 2 \| 🌐 Go \| 📅 2026-12-28                                          | 288 | Один Go-бинарник, который даёт агенту и живую базу, и поиск по коду                           | [Метаданные и анализ кода](#метаданные-и-анализ-кода)                         | 2026-12-28       |
-|  8 | [rlm-tools-bsl](https://github.com/Dach-Coin/rlm-tools-bsl) ⭐ 257 \| 🐛 49 \| 🌐 Python \| 📅 2026-11-26                      | 253 | Анализ огромных конфигураций (ERP, УХ) без RAG и без траты токенов на чтение файлов           | [Метаданные и анализ кода](#метаданные-и-анализ-кода)                         | 2026-11-26       |
+|  5 | [EDT-MCP](https://github.com/DitriXNew/EDT-MCP) ⭐ 380 \| 🐛 56 \| 🌐 Java \| 📅 2027-01-02                                    | 380 | Плагин, который открывает AI-агенту рабочее пространство 1C:EDT                               | [IDE-интеграции](#ide-интеграции)                                             | 2026-12-27       |
+|  6 | [Unica](https://github.com/IngvarConsulting/unica) ⭐ 313 \| 🐛 674 \| 🌐 Rust \| 📅 2027-01-02                                | 310 | Плагин для Claude Code и Codex: skills плюс собственный MCP runtime для 1С                    | [Плагины, правила и skills](#плагины-правила-и-skills)                        | 2026-12-28       |
+|  7 | [mcp-1c](https://github.com/feenlace/mcp-1c) ⭐ 292 \| 🐛 2 \| 🌐 Go \| 📅 2027-01-02                                          | 288 | Один Go-бинарник, который даёт агенту и живую базу, и поиск по коду                           | [Метаданные и анализ кода](#метаданные-и-анализ-кода)                         | 2026-12-28       |
+|  8 | [rlm-tools-bsl](https://github.com/Dach-Coin/rlm-tools-bsl) ⭐ 256 \| 🐛 49 \| 🌐 Python \| 📅 2026-11-26                      | 253 | Анализ огромных конфигураций (ERP, УХ) без RAG и без траты токенов на чтение файлов           | [Метаданные и анализ кода](#метаданные-и-анализ-кода)                         | 2026-11-26       |
 |  9 | [mcp-bsl-platform-context](https://github.com/alkoleft/mcp-bsl-platform-context) ⭐ 223 \| 🐛 15 \| 🌐 Kotlin \| 📅 2026-03-10 | 223 | Синтакс-помощник для AI — чтобы агент перестал выдумывать методы платформы                    | [Справка платформы](#справка-платформы)                                       | 2026-03-10       |
-| 10 | [code-index-mcp](https://github.com/Regsorm/code-index-mcp) ⭐ 206 \| 🐛 1 \| 🌐 Rust \| 📅 2027-01-01                         | 203 | Быстрый индекс кода для агента: один бинарник, SQLite, ответ за миллисекунды                  | [Метаданные и анализ кода](#метаданные-и-анализ-кода)                         | 2026-12-27       |
+| 10 | [code-index-mcp](https://github.com/Regsorm/code-index-mcp) ⭐ 206 \| 🐛 1 \| 🌐 Rust \| 📅 2027-01-02                         | 203 | Быстрый индекс кода для агента: один бинарник, SQLite, ответ за миллисекунды                  | [Метаданные и анализ кода](#метаданные-и-анализ-кода)                         | 2026-12-27       |
 | 11 | [mcp-1c-v1](https://github.com/fserg/mcp-1c-v1) ⭐ 172 \| 🐛 4 \| 🌐 TypeScript \| 📅 2025-08-04                               | 172 | RAG по структуре конфигурации: «найди, где хранится X» на естественном языке                  | [Метаданные и анализ кода](#метаданные-и-анализ-кода)                         | 2025-08-04       |
 | 12 | [CodePilot1C](https://github.com/ondysss/codepilot1c-edt) ⭐ 161 \| 🐛 87 \| 🌐 Java \| 📅 2026-10-19                          | 161 | AI-ассистент, встроенный прямо в EDT: чат, агентный режим и MCP Host                          | [IDE-интеграции](#ide-интеграции)                                             | 2026-10-19       |
-| 13 | [bsl-analyzer](https://github.com/itrous/bsl-analyzer) ⭐ 132 \| 🐛 184 \| 🌐 Rust \| 📅 2027-01-01                            | 130 | Быстрый анализатор BSL на Rust: линтер, LSP и MCP в одном бинарнике                           | [Проверка кода и тестирование](#проверка-кода-и-тестирование)                 | 2026-12-28       |
+| 13 | [bsl-analyzer](https://github.com/itrous/bsl-analyzer) ⭐ 132 \| 🐛 174 \| 🌐 Rust \| 📅 2027-01-02                            | 130 | Быстрый анализатор BSL на Rust: линтер, LSP и MCP в одном бинарнике                           | [Проверка кода и тестирование](#проверка-кода-и-тестирование)                 | 2026-12-28       |
 | 14 | [mcp-onec-test-runner](https://github.com/alkoleft/mcp-onec-test-runner) ⭐ 128 \| 🐛 21 \| 🌐 Kotlin \| 📅 2026-03-22         | 128 | METR — агент сам запускает YaXUnit-тесты, сборку и синтакс-контроль                           | [Проверка кода и тестирование](#проверка-кода-и-тестирование)                 | 2026-03-22       |
 | 15 | [1C Testpilot](https://github.com/ROCTUP/1c-testpilot) ⭐ 122 \| 🐛 4 \| 🌐 Python \| 📅 2026-12-20                            | 120 | Агент кликает по интерфейсу 1С сам: открывает формы, заполняет документы, проверяет результат | [UI-тестирование и агент в интерфейсе](#ui-тестирование-и-агент-в-интерфейсе) | 2026-12-20       |
 
@@ -77,7 +77,7 @@ Open-source проекты каталога по числу звёзд на GitH
 
 ### IDE-интеграции
 
-#### [EDT-MCP](https://github.com/DitriXNew/EDT-MCP) ⭐ 380 | 🐛 49 | 🌐 Java | 📅 2026-12-31
+#### [EDT-MCP](https://github.com/DitriXNew/EDT-MCP) ⭐ 380 | 🐛 56 | 🌐 Java | 📅 2027-01-02
 
 **Плагин, который открывает AI-агенту рабочее пространство 1C:EDT.**
 Агент видит проект так же, как вы в IDE: ходит по метаданным и модулям, строит иерархию вызовов, получает подсказки Content Assist, проверяет текст запроса (включая режим СКД), снимает скриншоты форм, обновляет базу и запускает отладку. Главный выбор, если вы живёте в EDT и хотите, чтобы агент опирался на её понимание кода, а не на grep по файлам.
@@ -86,7 +86,7 @@ Open-source проекты каталога по числу звёзд на GitH
 
 Java · HTTP, SSE · EDT 2025.2+ · ✅ ![stars](https://img.shields.io/github/stars/DitriXNew/EDT-MCP?style=flat\&label=%E2%AD%90)
 
-#### [edt-bridge](https://github.com/keyfire/edt-bridge) ⭐ 32 | 🐛 0 | 🌐 Java | 📅 2026-12-31
+#### [edt-bridge](https://github.com/keyfire/edt-bridge) ⭐ 32 | 🐛 0 | 🌐 Java | 📅 2027-01-02
 
 **Живая семантическая модель EDT для агента — не только чтение, но и запись.**
 Агент спрашивает не файлы, а запущенную IDE: реальные ошибки валидации EDT, типы метаданных, перекрёстные ссылки, проверку запроса по метаданным проекта, синтакс-помощник. Плюс инструменты записи и рефакторинга, работа с ИБ и отладчик. Запись защищена токеном и сначала возвращает план. Автор — тот же, что у elemctl и xbsl.
@@ -114,7 +114,7 @@ Java · HTTP, SSE · EDT 2023.x–2026.x · 🚧 ![stars](https://img.shields.io
 
 Java · MCP Host · EDT, JDK 17 · ✅ ![stars](https://img.shields.io/github/stars/ondysss/codepilot1c-edt?style=flat\&label=%E2%AD%90)
 
-#### [1C: Platform Tools MCP](https://github.com/yellow-hammer/mcp-1c-platform-tools) ⭐ 48 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-31
+#### [1C: Platform Tools MCP](https://github.com/yellow-hammer/mcp-1c-platform-tools) ⭐ 48 | 🐛 2 | 🌐 TypeScript | 📅 2027-01-01
 
 **MCP-обёртка над VS Code-расширением [1C: Platform Tools](https://marketplace.visualstudio.com/items?itemName=yellow-hammer.1c-platform-tools).**
 Всё, что расширение умеет делать с проектом 1С (сборка, выгрузка, запуск и т. п.), становится доступным агенту в Cursor, VS Code или любом MCP-клиенте. С версии 0.3 — ещё и запросы к данным базы через OData. Для тех, кто ведёт 1С-проекты в VS Code, а не в EDT.
@@ -130,7 +130,7 @@ JavaScript · MCP · Windows · ✅ ![stars](https://img.shields.io/github/stars
 
 ### Живая база и фреймворки
 
-#### [1c\_mcp](https://github.com/vladimir-kharin/1c_mcp) ⭐ 630 | 🐛 63 | 🌐 1C Enterprise | 📅 2026-12-29
+#### [1c\_mcp](https://github.com/vladimir-kharin/1c_mcp) ⭐ 630 | 🐛 55 | 🌐 1C Enterprise | 📅 2027-01-02
 
 **Фреймворк, чтобы сделать MCP-сервер из самой базы 1С.**
 Ставите расширение `MCP_Сервер.cfe` — вся механика протокола уже внутри. Вам остаётся на BSL описать свои инструменты (`ДобавитьИнструменты()` / `ВыполнитьИнструмент()`), и агент сможет вызывать вашу бизнес-логику. Поддерживает resources и prompts, подключается напрямую по HTTP, через Python-прокси (stdio + OAuth2) или в Docker. Самый популярный проект каталога.
@@ -174,21 +174,21 @@ Rust · HTTP · 🚧 ![stars](https://img.shields.io/github/stars/1c-neurofish/v
 
 ### Метаданные и анализ кода
 
-#### [mcp-1c](https://github.com/feenlace/mcp-1c) ⭐ 292 | 🐛 2 | 🌐 Go | 📅 2026-12-28
+#### [mcp-1c](https://github.com/feenlace/mcp-1c) ⭐ 292 | 🐛 2 | 🌐 Go | 📅 2027-01-02
 
 **Один Go-бинарник, который даёт агенту и живую базу, и поиск по коду.**
 Подключается к HTTP-сервису 1С (расширение ставит сам): метаданные, формы, запросы с параметрами, журнал регистрации. Если рядом лежит выгрузка конфигурации — ищет по BSL (BM25, regex, точное совпадение). Без Python, Docker и прочего рантайма — скачал и запустил.
 
 Go · stdio · 8.3+ · ✅ ![stars](https://img.shields.io/github/stars/feenlace/mcp-1c?style=flat\&label=%E2%AD%90)
 
-#### [rlm-tools-bsl](https://github.com/Dach-Coin/rlm-tools-bsl) ⭐ 257 | 🐛 49 | 🌐 Python | 📅 2026-11-26
+#### [rlm-tools-bsl](https://github.com/Dach-Coin/rlm-tools-bsl) ⭐ 256 | 🐛 49 | 🌐 Python | 📅 2026-11-26
 
 **Анализ огромных конфигураций (ERP, УХ) без RAG и без траты токенов на чтение файлов.**
 Вместо того чтобы агент сам читал тысячи модулей, он пишет короткие скрипты в песочнице с 60+ хелперами поверх SQLite-индекса методов и графа вызовов. Понимает CF, EDT, CFE, MDO и кириллицу. Хорош для вопросов «как устроен этот механизм» и «где это вызывается».
 
 Python · HTTP, stdio · платформа не нужна · ✅ ![stars](https://img.shields.io/github/stars/Dach-Coin/rlm-tools-bsl?style=flat\&label=%E2%AD%90)
 
-#### [code-index-mcp](https://github.com/Regsorm/code-index-mcp) ⭐ 206 | 🐛 1 | 🌐 Rust | 📅 2027-01-01
+#### [code-index-mcp](https://github.com/Regsorm/code-index-mcp) ⭐ 206 | 🐛 1 | 🌐 Rust | 📅 2027-01-02
 
 **Быстрый индекс кода для агента: один бинарник, SQLite, ответ за миллисекунды.**
 Разбирает выгрузки Конфигуратора и EDT (конфигурация на 88 тыс. файлов индексируется минут за шесть) и даёт 32 инструмента: 20 универсальных на tree-sitter для 14 языков и 12 специально под 1С/BSL. Ставится одной командой, без Python и Docker. Хорош, когда агенту нужно быстро найти «где объявлено» и «кто вызывает» в большой конфигурации.
@@ -283,7 +283,7 @@ Python · HTTP · Docker, Elasticsearch · ✅ ![stars](https://img.shields.io/g
 
 ### Проверка кода и тестирование
 
-#### [bsl-analyzer](https://github.com/itrous/bsl-analyzer) ⭐ 132 | 🐛 184 | 🌐 Rust | 📅 2027-01-01
+#### [bsl-analyzer](https://github.com/itrous/bsl-analyzer) ⭐ 132 | 🐛 174 | 🌐 Rust | 📅 2027-01-02
 
 **Быстрый анализатор BSL на Rust: линтер, LSP и MCP в одном бинарнике.**
 180 диагностик, LSP для VS Code/Cursor/Zed, CLI с отчётами SARIF/JSONL для CI и MCP-профили для справки и работы с проектом. Агент может сам проверить только что написанный код, не дожидаясь EDT.
@@ -297,7 +297,7 @@ Rust · stdio, LSP · платформа не нужна · 🚧 ![stars](https:
 
 Kotlin · stdio · JDK 17, 8.3.10+, YaXUnit · ✅ ![stars](https://img.shields.io/github/stars/alkoleft/mcp-onec-test-runner?style=flat\&label=%E2%AD%90)
 
-#### [mcp-bsl-lsp-bridge](https://github.com/SteelMorgan/mcp-bsl-lsp-bridge) ⭐ 71 | 🐛 1 | 🌐 Go | 📅 2026-11-30
+#### [mcp-bsl-lsp-bridge](https://github.com/SteelMorgan/mcp-bsl-lsp-bridge) ⭐ 71 | 🐛 4 | 🌐 Go | 📅 2026-11-30
 
 **Мост к BSL Language Server: навигация, символы, 100+ диагностик и рефакторинг через MCP.**
 Если BSL LS у вас уже настроен — это самый короткий путь дать его возможности агенту.
@@ -456,28 +456,28 @@ Python · Claude Code и др. · ✅ ![stars](https://img.shields.io/github/sta
 
 Не MCP-серверы общего назначения, а готовые наборы знаний и инструментов для агента, часто поверх серверов из разделов выше. Ставятся один раз и сразу дают агенту «опыт» 1С-разработчика.
 
-#### [cc-1c-skills](https://github.com/Nikolay-Shirokov/cc-1c-skills) ⭐ 901 | 🐛 18 | 🌐 Python | 📅 2026-12-28
+#### [cc-1c-skills](https://github.com/Nikolay-Shirokov/cc-1c-skills) ⭐ 902 | 🐛 20 | 🌐 Python | 📅 2026-12-28
 
 **Самый популярный набор skills для 1С: полный цикл разработки для Claude Code, Cursor и Codex.**
 Даёт модели готовые абстракции над XML-форматами выгрузки и CLI Конфигуратора, чтобы агент работал с сутью задачи (объект, форма, роль, СКД), а не с тысячами строк XML. Плюс «глаза и руки» для проверки результата через веб-клиент. Установка — скопировать `.claude/skills/` в проект; есть версии на PowerShell и Python.
 
 PowerShell, Python · Claude Code, Cursor, Codex · ✅ ![stars](https://img.shields.io/github/stars/Nikolay-Shirokov/cc-1c-skills?style=flat\&label=%E2%AD%90)
 
-#### [Unica](https://github.com/IngvarConsulting/unica) ⭐ 312 | 🐛 695 | 🌐 Rust | 📅 2027-01-01
+#### [Unica](https://github.com/IngvarConsulting/unica) ⭐ 313 | 🐛 674 | 🌐 Rust | 📅 2027-01-02
 
 **Плагин для Claude Code и Codex: skills плюс собственный MCP runtime для 1С.**
 Агент создаёт и проверяет метаданные, формы, EPF/ERF, СКД, роли, запускает 1С и ищет по BSL через единый сервер `unica`. Ставится из marketplace, runtime скачивается с проверкой SHA-256. Windows, Linux, macOS.
 
 Rust, Python · Claude Code, Codex · 8.3.27 для запуска 1С · ✅ ![stars](https://img.shields.io/github/stars/IngvarConsulting/unica?style=flat\&label=%E2%AD%90)
 
-#### [ai\_rules\_1c](https://github.com/comol/ai_rules_1c) ⭐ 590 | 🐛 1 | 🌐 PowerShell | 📅 2027-01-01
+#### [ai\_rules\_1c](https://github.com/comol/ai_rules_1c) ⭐ 590 | 🐛 1 | 🌐 PowerShell | 📅 2027-01-02
 
 **Правила, субагенты и skills для AI-разработки на 1С — для любого агента.**
 Бывший `cursor_rules_1c`. Стандарты кода, формы, запросы, тестирование, каталог антипаттернов, 13 субагентов и диспетчер MCP-инструментов. Работает в Cursor, Claude Code, Codex, OpenCode, Cline и ещё десятке инструментов, ставится скриптом.
 
 Markdown · 11+ агентов · ✅ ![stars](https://img.shields.io/github/stars/comol/ai_rules_1c?style=flat\&label=%E2%AD%90)
 
-#### [claude-code-skills-1c](https://github.com/Desko77/claude-code-skills-1c) ⭐ 112 | 🐛 0 | 🌐 Python | 📅 2026-12-28
+#### [claude-code-skills-1c](https://github.com/Desko77/claude-code-skills-1c) ⭐ 113 | 🐛 0 | 🌐 Python | 📅 2026-12-28
 
 **117 skills для Claude Code: агент собирает исходники 1С из компактного JSON, а не правит XML руками.**
 Метаданные, формы, расширения, роли, СКД, макеты, обработки плюс 14 валидаторов и единый индекс конфигурации для перекрёстных проверок. Базовая генерация работает офлайн без платформы.
@@ -534,4 +534,4 @@ Cursor, Copilot, Claude · ✅
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
